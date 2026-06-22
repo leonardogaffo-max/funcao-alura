@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolhas sobre Inteligência Artificial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="caixa-principal">
+        <div class="topo">
+            <p class="materia">Atividade de Tecnologia</p>
+            <h1>Você decide o futuro da IA</h1>
+            <p class="subtitulo">Leia a situação e escolha o que Gabriel faria em cada momento.</p>
+        </div>
+
+        <section class="area-slide">
+            <div class="slide ativo" id="slide-0">
+                <p class="etapa">Etapa 1 de 5</p>
+                <h2>A nova tecnologia</h2>
+                <p class="texto">
+                    Saindo da escola, Gabriel conhece um chat capaz de responder perguntas, criar imagens e até gerar áudios realistas. Ele fica curioso, mas também um pouco desconfiado.
+                </p>
+
+                <div class="opcoes">
+                    <button class="botao-opcao" onclick="selectOption(0, this)">Acha assustador e prefere tomar cuidado</button>
+                    <button class="botao-opcao" onclick="selectOption(0, this)">Acha incrível e quer testar logo</button>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-1">
+                <p class="etapa">Etapa 2 de 5</p>
+                <h2>Trabalho da escola</h2>
+                <p class="texto">
+                    Depois de algumas aulas sobre IA, a professora pede um trabalho sobre tecnologia em sala de aula. Gabriel precisa decidir como vai usar as ferramentas disponíveis.
+                </p>
+
+                <div class="opcoes">
+                    <button class="botao-opcao" onclick="selectOption(1, this)">Usa a IA para pesquisar ideias e depois escreve com suas palavras</button>
+                    <button class="botao-opcao" onclick="selectOption(1, this)">Faz o trabalho com conversas, pesquisas e opinião própria</button>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-2">
+                <p class="etapa">Etapa 3 de 5</p>
+                <h2>O trabalho do futuro</h2>
+                <p class="texto">
+                    A turma começa a discutir se a IA vai ajudar as pessoas ou substituir muitos empregos. Gabriel escuta os dois lados antes de responder.
+                </p>
+
+                <div class="opcoes">
+                    <button class="botao-opcao" onclick="selectOption(2, this)">Defende que a IA pode criar novas oportunidades</button>
+                    <button class="botao-opcao" onclick="selectOption(2, this)">Fica preocupado com quem pode perder o emprego</button>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-3">
+                <p class="etapa">Etapa 4 de 5</p>
+                <h2>Imagem final</h2>
+                <p class="texto">
+                    Para fechar a atividade, Gabriel precisa criar uma imagem que represente sua opinião sobre inteligência artificial.
+                </p>
+
+                <div class="opcoes">
+                    <button class="botao-opcao" onclick="selectOption(3, this)">Usa um gerador de imagens por IA</button>
+                    <button class="botao-opcao" onclick="selectOption(3, this)">Cria no Paint ou em outro programa simples</button>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-4">
+                <p class="etapa">Etapa 5 de 5</p>
+                <h2>Conclusão</h2>
+                <p class="texto">
+                    No final, Gabriel percebe que a IA pode ser útil, mas precisa ser usada com responsabilidade. Ela pode ajudar nos estudos, no trabalho e na criatividade, desde que as pessoas continuem pensando por conta própria.
+                </p>
+
+                <div class="opcoes">
+                    <button class="botao-opcao botao-reiniciar" onclick="restartQuiz()">Começar de novo</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="botoes-baixo">
+            <button class="botao-nav" id="prevBtn" onclick="navigate(-1)" disabled>Voltar</button>
+            <span id="progressText">Pergunta 1/5</span>
+            <button class="botao-nav" id="nextBtn" onclick="navigate(1)">Avançar</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
